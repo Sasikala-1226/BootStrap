@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about job openings at Jovian and submit your application now" />
+  <meta property="og:title" content="Jovian Careers" />
+  <meta property="og:description" content="Learn about job openings at Jovian and submit your application now" />
+  <meta property="og:image" content="/preview.png" />
+  <link rel="icon" href="https://static-asset.inc42.com/logo/jovian.png" type="image/x-icon" />
+  <title>BootStrap</title>
+
+  <!-- BOOTSTRAP LINK -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous" />
+  <!-- 
+    <style>
+        :root{
+            --primary-color:#3498db;
+            --secondary-color:#2ecc71;
+            --font-size:16px;
+        }
+    </style> -->
+
+  <!-- FONTS TAGS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+  <div class="container" style="height: 200px; background-color: var(--bs-blue);">
+
+    <!-- CONTAINER EXAMPLE -->
+    <!-- <div class="row">
+            <div class="col-5 col-md-6 col-lg-3" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-1
+            </div>
+
+             <div class="col" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-2
+            </div>
+
+             <div class="col" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-3
+            </div>
+        </div> -->
+
+    <!-- OFFSET -->
+    <!-- <div class="row">
+          <div class="col " style="border: 1px solid black; background-color: antiquewhite;">
+               BOX-1
+          </div> -->
+
+    <!-- here the offset will be add after >576 -->
+    <!-- <div class="col-6 offset-sm-3 " style="border: 1px solid black; background-color: antiquewhite;">
+               BOX-2
+          </div>
+        </div> -->
+
+    <!-- GUTTER -->
+    <!-- <div class="row gap-5">
+            <div class="col" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-1
+            </div>
+
+             <div class="col" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-2
+            </div>
+
+             <div class="col" style="border: 1px solid black;background-color: rgb(173, 221, 30);">
+                BOX-3
+            </div>
+        </div> -->
+  </div>
+
+  <!-- SPACING UTILITY -->
+  <!-- <div class="mt-3 mb-2" > Top margin of 3 and a bottom margin of 2</div>
+        <div class="p-4"> Padding on all sides with the size of 4</div> -->
+
+  <!-- TEXT UTILITIES -->
+  <!-- <p class="fw-bold">Text is bold(fw-Font Weight)</p>
+        <p class="fst-italic">Text is bold(fst-Font Style)</p>
+        <p class="text-center">Text is bold(text Alingmenet)</p> -->
+
+  <!-- BACKGROUNG UTILITIES -->
+  <br>
+  <!-- <div class="bg-primary text-white">This div has a primary background color and white text</div><br>
+  <div class="p-3 mb-2 bg-primary  .bg-gradient text-white">.bg-primary(This div has a primary background color and white text)</div>
+  <div class="p-3 mb-2 bg-primary-subtle text-primary-emphasis">.bg-primary-subtle</div>
+  <div class="p-3 mb-2 bg-secondary text-white">.bg-secondary</div>
+  <div class="p-3 mb-2 bg-secondary-subtle text-secondary-emphasis">.bg-secondary-subtle</div>
+  <div class="p-3 mb-2 bg-success text-white">.bg-success</div>
+  <div class="p-3 mb-2 bg-success-subtle text-success-emphasis">.bg-success-subtle</div>
+  <div class="p-3 mb-2 bg-danger text-white">.bg-danger</div>
+  <div class="p-3 mb-2 bg-danger-subtle text-danger-emphasis">.bg-danger-subtle</div>
+  <div class="p-3 mb-2 bg-warning text-dark">.bg-warning</div>
+  <div class="p-3 mb-2 bg-warning-subtle text-warning-emphasis">.bg-warning-subtle</div>
+  <div class="p-3 mb-2 bg-info text-dark">.bg-info</div>
+  <div class="p-3 mb-2 bg-info-subtle text-info-emphasis">.bg-info-subtle</div>
+  <div class="p-3 mb-2 bg-light text-dark">.bg-light</div>
+  <div class="p-3 mb-2 bg-light-subtle text-light-emphasis">.bg-light-subtle</div>
+  <div class="p-3 mb-2 bg-dark text-white">.bg-dark</div>
+  <div class="p-3 mb-2 bg-dark-subtle text-dark-emphasis">.bg-dark-subtle</div>
+  <div class="p-3 mb-2 bg-body-secondary">.bg-body-secondary</div>
+  <div class="p-3 mb-2 bg-body-tertiary">.bg-body-tertiary</div>
+  <div class="p-3 mb-2 bg-body text-body">.bg-body</div>
+  <div class="p-3 mb-2 bg-black text-white">.bg-black</div>
+  <div class="p-3 mb-2 bg-white text-dark">.bg-white</div>
+  <div class="p-3 mb-2 bg-transparent text-body">.bg-transparent</div> -->
+
+  <!-- RADIANT COLORS -->
+  <!-- <div class="p-3 mb-2 bg-secondary text-white">.bg-secondary</div>
+ <div class="p-3 mb-2 bg-secondary bg-gradient text-white">.bg-secondary Gradient</div> -->
+
+  <!-- DISPLAY UTILITIES -->
+  <!-- <span class="d-inline p-2 text-bg-primary">d-block</span>
+  <span class="d-block p-2 text-bg-dark">d-block</span>
+  <span class="d-inline-block p-2 text-bg-dark">d-block</span>
+  <span class="d-inline-block p-2 text-bg-dark">d-block</span> -->
+
+  <!--DISPLAY UTILITIES(Hiding elements) -->
+  <!-- <div class="d-lg-none">hide on lg and wider screens</div>
+  <div class="d-none d-lg-block">hide on screens smaller than lg</div>
+  <div class="d-block">Visible on all</div>
+  <div class="d-block .d-sm-none">Visible only on xs</div>
+  <div class=".d-none .d-sm-block .d-md-none">Visible only on sm</div>
+  <div class=".d-none .d-md-block .d-lg-none">Visible only on md</div> -->
+
+  <!-- DISPLAY UTILITIES(FLEX) -->
+  <div class="d-flex p-2" style="border: 1px solid black;">I'm a flexbox container!</div>
+  <div class="d-inline-flex p-2" style="border: 1px solid black;">I'm an inline flexbox container!</div>
+
+  <div class="d-none d-sm-block d-md-flex p-3 bg-primary">
+    <div>Item1</div>
+    <div>Item1</div>
+    <div>Item1</div>
+
+  </div>
+  <div class="d-flex flex-row mb-3">
+    <div class="p-2">Flex item 1</div>
+    <div class="p-2">Flex item 2</div>
+    <div class="p-2">Flex item 3</div>
+  </div>
+  <div class="d-flex flex-row-reverse">
+    <div class="p-2">Flex item 1</div>
+    <div class="p-2">Flex item 2</div>
+    <div class="p-2">Flex item 3</div>
+  </div>
+
+  <div class="d-flex flex-column mb-3">
+    <div class="p-2">Flex item 1</div>
+    <div class="p-2">Flex item 2</div>
+    <div class="p-2">Flex item 3</div>
+  </div>
+
+  <div class="d-flex flex-column-reverse">
+    <div class="p-2">Flex item 1</div>
+    <div class="p-2">Flex item 2</div>
+    <div class="p-2">Flex item 3</div>
+  </div>
+
+  <div class="d-sm-flex d-md-none flex-sm-row mb-3">
+    <div class="p-2">Flex item 1 on sm</div>
+    <div class="p-2">Flex item 2 on sm</div>
+    <div class="p-2">Flex item 3 on sm</div>
+  </div>
+
+  <div class="d-flex d-md-none flex-row mb-3">
+    <div class="p-2">Flex item 1 on small</div>
+    <div class="p-2">Flex item 2 on sm</div>
+    <div class="p-2">Flex item 3 on sm</div>
+  </div>
+
+  <!-- justify-content -->
+
+  <div class="d-flex justify-content-start">justify-content</div>
+  <div class="d-flex justify-content-end">justify-content</div>
+  <div class="d-flex justify-content-center">justify-content</div>
+  <div class="d-flex justify-content-between">justify-content</div>
+  <div class="d-flex justify-content-around">justify-content</div>
+  <div class="d-flex justify-content-evenly">justify-content</div>
+
+  <div class="d-flex bg-primary fw-bold justify-content-end">
+    <div>Item1</div>
+    <div>Item2</div>
+    <div>Item3</div>
+  </div>
+
+
+
+  <!-- NAVBAR -->
+  <div>
+
+    NAVBAR
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <div>
+    ABOUT SECTION
+
+  </div>
+
+  <!-- JOBS -->
+  <div>
+    JOBS
+
+
+  </div>
+
+  <!-- APPLICATION FORM -->
+  <div>
+    APPLICATION FORM
+
+  </div>
+
+  <!-- FOOTER -->
+  <div>
+    FOOTER
+
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
